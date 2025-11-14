@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Amma</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffcad4, #ffe5ec, #e2f0cb);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      max-width: 600px;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #d6336c;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-top: 0;
+    }
+    .heart {
+      font-size: 3rem;
+      color: #ff4d6d;
+      margin: 20px 0;
+      animation: heartbeat 1.5s infinite;
+    }
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.2); }
+      40% { transform: scale(1); }
+      60% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .footer-msg {
+      margin-top: 25px;
+      font-size: 1rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Happy Birthday, Amma! 🎉🎂</h1>
+    <div class="heart">❤️</div>
+    <p>
+      Amma, you are my strength, my guide, and my biggest blessing. <br>
+      I may not say it every day, but I hope you always know how much I love you.
+      Thank you for everything you do, seen and unseen, with endless love.
+    </p>
+    <p>
+      Wishing you a year filled with health, happiness, and all the love you deserve. 💖
+    </p>
+    <p class="footer-msg">With all my love,<br>— Athul</p>
+  </div>
+</body>
+</html>
